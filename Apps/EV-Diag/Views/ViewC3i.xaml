@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MAUI.Views.ViewC3i">
+    <VerticalStackLayout>
+        <StackLayout Orientation="Horizontal">
+            <VerticalStackLayout>
+                <Image x:Name="VehImage" Source="trucks.jpg" WidthRequest="300"  Margin="0,20,0,0" Aspect="AspectFit" />
+            </VerticalStackLayout>
+            <VerticalStackLayout>
+                <HorizontalStackLayout>
+                    <Label Text="Cylinder1"/>
+                    <Label Text="" x:Name="cylinder1"/>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout>
+                    <Label Text="Cylinder2"/>
+                    <Label Text="" x:Name="cylinder2"/>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout>
+                    <Label Text="Cylinder3"/>
+                    <Label Text="" x:Name="cylinder3"/>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout>
+                    <Label Text="Cylinder4"/>
+                    <Label Text="" x:Name="cylinder4"/>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout>
+                    <Label Text="Cylinder5"/>
+                    <Label Text="" x:Name="cylinder5"/>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout>
+                    <Label Text="Cylinder6"/>
+                    <Label Text="" x:Name="cylinder6"/>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout>
+                    <Label Text="Cylinder7"/>
+                    <Label Text="" x:Name="cylinder7"/>
+                </HorizontalStackLayout>
+            </VerticalStackLayout>
+        </StackLayout>
+        <VerticalStackLayout>
+            <HorizontalStackLayout>
+                <Label Text="Select"/>
+                <Picker x:Name="myPicker"
+                 Title="Select Model"
+                 MinimumWidthRequest="250"
+                />
+                <Button
+                 x:Name="btnRead"
+                 Text="Read"
+                 TextColor="White"
+                 CornerRadius="10"
+                 FontAttributes="Bold"
+                 BackgroundColor="Red"
+                 Padding="6"
+                 WidthRequest="160"
+                 FontSize="16"
+                 HorizontalOptions="FillAndExpand"
+                 Margin="5,0"/>
+
+                <Button
+                  x:Name="btnWrite"
+                  Text="Write"
+                  TextColor="White"
+                  CornerRadius="10"
+                  FontAttributes="Bold"
+                  BackgroundColor="Green"
+                  HorizontalOptions="FillAndExpand"
+                  Margin="5,0"
+                  Padding="6"
+                  WidthRequest="160"
+                  FontSize="16"/>
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+    </VerticalStackLayout>
+</ContentView>

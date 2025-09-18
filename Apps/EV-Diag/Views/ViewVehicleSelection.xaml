@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MAUI.Views.ViewVehicleSelection"
+             
+             BackgroundColor="#DCDDDF">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1*" />
+            <ColumnDefinition Width="4*" />
+        </Grid.ColumnDefinitions>
+        
+
+        <!-- Left Column -->
+        <StackLayout Grid.Column="0" Padding="0" Margin="10,35,0,0">
+            <!-- Label for "Select Model" -->
+            <StackLayout Spacing="10">
+                <Label Text="Select Model"
+                       FontSize="16"
+                       FontAttributes="Bold"
+                       FontFamily="ArialFont"
+                       TextColor="Black"
+                       VerticalOptions="Center"
+                       HorizontalTextAlignment="Start"
+                       Margin="10,0" />
+                <!-- Picker -->
+                <Picker x:Name="myPicker"
+                        MinimumWidthRequest="150"
+                        FontFamily="ArialFont"
+                        SelectedIndexChanged="OnPickerSelectedIndexChanged">
+                    <Picker.TextColor>
+                        <AppThemeBinding Light="Black" Dark="Black" />
+                    </Picker.TextColor>
+                    <Picker.BackgroundColor>
+                        <AppThemeBinding Light="White" Dark="White" />
+                    </Picker.BackgroundColor>
+                </Picker>
+            </StackLayout>
+            <!-- BO Image -->
+            <Image Source="bo.png"
+                   HeightRequest="270"
+                   WidthRequest="270"
+                   Margin="10"
+                   Aspect="AspectFit" />
+        </StackLayout>
+
+        <!-- Right Column -->
+        <StackLayout Grid.Column="1" Padding="10" Margin="0,25,0,0">
+            <!-- ECU CollectionView -->
+            <CollectionView x:Name="collectionECUs"
+                            SelectionChanged="OnSelectionChanged"
+                            VerticalOptions="FillAndExpand"
+                            HorizontalOptions="FillAndExpand"
+                            SelectionMode="Single"
+                            EmptyView="No ECU's found!">
+                <CollectionView.ItemsLayout>
+                    <GridItemsLayout Orientation="Vertical"
+                                     HorizontalItemSpacing="10"
+                                     VerticalItemSpacing="10"
+                                     Span="3" />
+                </CollectionView.ItemsLayout>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <StackLayout Orientation="Vertical"
+             Padding="3">
+                            <StackLayout.Triggers>
+                                <DataTrigger TargetType="StackLayout"
+                     Binding="{Binding IsSelected}"
+                     Value="True">
+                                    <Setter Property="BackgroundColor" Value="#F47F21" />
+                                </DataTrigger>
+                                <DataTrigger TargetType="StackLayout"
+                     Binding="{Binding IsSelected}"
+                     Value="False">
+                                    <Setter Property="BackgroundColor" Value="White" />
+                                </DataTrigger>
+                            </StackLayout.Triggers>
+
+                            <!-- The rest remains unchanged -->
+                            <Border Stroke="Transparent"
+            StrokeThickness="1"
+            StrokeShape="Rectangle 8,8,8,8"
+            Margin="10"
+            Padding="10"
+            HorizontalOptions="FillAndExpand">
+                                <VerticalStackLayout MinimumWidthRequest="88"
+                             MinimumHeightRequest="90">
+                                    <Image Source="{Binding Img}"
+                   Aspect="AspectFit"
+                   Margin="5"
+                   HeightRequest="89" />
+                                    <Label Text="{Binding Name}"
+       VerticalOptions="CenterAndExpand"
+       HorizontalOptions="CenterAndExpand"
+       HorizontalTextAlignment="Center"
+       TextColor="Black"
+       FontFamily="ArialFont"
+       FontSize="Small"                                   
+       FontAttributes="Bold"
+       BackgroundColor="#F47F21"
+       Padding="10,5"/>
+
+                                </VerticalStackLayout>
+                            </Border>
+                        </StackLayout>
+
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </StackLayout>
+        
+
+       
+        <!-- Back Button with Circular Orange Background on Press -->
+        <AbsoluteLayout>
+            
+            <Grid AbsoluteLayout.LayoutBounds="0.05,1,44,44"
+          AbsoluteLayout.LayoutFlags="PositionProportional"
+          Margin="10"
+          HeightRequest="44"
+          WidthRequest="44">
+
+                <!-- Orange circle background (hidden by default) -->
+                <BoxView x:Name="PressedBackground"
+                 Color="#F47F21"
+                 CornerRadius="22"
+                 IsVisible="False"
+                 HeightRequest="44"
+                 WidthRequest="44"
+                 HorizontalOptions="Center"
+                 VerticalOptions="Center" />
+
+                <!-- Back arrow button -->
+                <ImageButton Source="back_arrow.png"
+                     BackgroundColor="Transparent"
+                     HeightRequest="40"
+                     WidthRequest="40"
+                     HorizontalOptions="Center"
+                     VerticalOptions="Center"
+                     Clicked="OnBackButtonClicked"
+                     Pressed="ImageButton_Pressed"
+                     Released="ImageButton_Released" />
+            </Grid>
+        </AbsoluteLayout>
+
+    </Grid>
+</ContentView> 

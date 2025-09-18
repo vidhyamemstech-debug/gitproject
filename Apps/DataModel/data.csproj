@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9E869D31-CE9A-4D6D-A07D-01E507AB3A62}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>IvaDiag.DataModel</RootNamespace>
+    <AssemblyName>IvaDiag.DataModel</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Management.Instrumentation" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.AccessControl, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.AccessControl.6.0.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Permissions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Permissions.8.0.0\lib\net462\System.Security.Permissions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Principal.Windows.5.0.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\AutoUpdate\BlCfg.cs">
+      <Link>Update\BlCfg.cs</Link>
+    </Compile>
+    <Compile Include="..\AutoUpdate\DataModel.cs">
+      <Link>Update\DataModel.cs</Link>
+    </Compile>
+    <Compile Include="..\AutoUpdate\Hash.cs">
+      <Link>Update\Hash.cs</Link>
+    </Compile>
+    <Compile Include="..\AutoUpdate\Updater.cs">
+      <Link>Update\Updater.cs</Link>
+    </Compile>
+    <Compile Include="..\Lib\SettingsManager.cs">
+      <Link>Update\SettingsManager.cs</Link>
+    </Compile>
+    <Compile Include="AppData.cs" />
+    <Compile Include="DiagData.cs" />
+    <Compile Include="DataModel\DiagElement.cs" />
+    <Compile Include="DataModel\DiagExt.cs" />
+    <Compile Include="DataModel\Diagroot.cs" />
+    <Compile Include="GlobalSuppressions.cs" />
+    <Compile Include="JsonModel\DataModel\DataModelRoot.cs" />
+    <Compile Include="JsonModel\DataModel\DynamicParameterItem.cs" />
+    <Compile Include="JsonModel\DtcModel\DtcEraseConfigList.cs" />
+    <Compile Include="JsonModel\DtcModel\DtcList.cs" />
+    <Compile Include="JsonModel\DtcModel\DtcListRoot.cs" />
+    <Compile Include="JsonModel\DtcModel\DtcReadConfigList.cs" />
+    <Compile Include="JsonModel\DtcModel\DtcRoot.cs" />
+    <Compile Include="ECUData.cs" />
+    <Compile Include="JsonModel\GroupModel\Group.cs" />
+    <Compile Include="JsonModel\OemRoot\OemHistory.cs" />
+    <Compile Include="JsonModel\OemRoot\OemList.cs" />
+    <Compile Include="JsonModel\OemRoot\OemRoot.cs" />
+    <Compile Include="JsonModel\OemRoot\OemSuppotHardware.cs" />
+    <Compile Include="JsonModel\ReadInfoModel\Info.cs" />
+    <Compile Include="JsonModel\ReadInfoModel\ReadInfoRoot.cs" />
+    <Compile Include="JsonModel\VehicleListModel.cs" />
+    <Compile Include="JsonModel\VehicleListRoot.cs" />
+    <Compile Include="ModelClass\DyParamter.cs" />
+    <Compile Include="ModelClass\MenuItems.cs" />
+    <Compile Include="ModelClass\MenuRoot.cs" />
+    <Compile Include="ModelClass\OemModel\OemHistory.cs" />
+    <Compile Include="ModelClass\OemModel\OemList.cs" />
+    <Compile Include="ModelClass\OemModel\OemRootClass.cs" />
+    <Compile Include="ModelClass\OemModel\OemSupprtHardware.cs" />
+    <Compile Include="ModelClass\VehicleListModelClass.cs" />
+    <Compile Include="ModelClass\VehicleLIstRootClass.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Utility\ConstantItems.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DataModel\DiagRoot.cd" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Image\line.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Image\logos.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\hw\hwl\hwl.csproj">
+      <Project>{1c6b4add-a34c-4fc2-8274-a08c323ad246}</Project>
+      <Name>hwl</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,14 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+**/bin/
+**/obj/
+/AppData/dlls
+/packages
+.bak
+/release/publish
+/release/pakage/MAUI_0.0.1.0_Debug_Test
+/EV-Diag/EV-Diag.csproj.user
+**/.vs/
+*.pdb
+*.xml

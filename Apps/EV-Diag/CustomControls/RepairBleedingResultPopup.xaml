@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<mauiPopup:BasePopupPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:mauiPopup="clr-namespace:MauiPopup.Views;assembly=MauiPopup"
+             x:Class="EV_Diag.CustomControls.RepairBleedingResultPopup"
+             Background="Transparent"
+             IsCloseOnBackgroundClick="False"
+              >
+    <Grid HorizontalOptions="FillAndExpand" VerticalOptions="FillAndExpand">
+        <!-- Popup frame -->
+        <Frame BackgroundColor="White"
+     Padding="30"
+     BorderColor="Black"
+     CornerRadius="0"
+     HorizontalOptions="Center"
+     VerticalOptions="Center"
+    >
+
+            <VerticalStackLayout Spacing="25">
+                <!-- Popup Title Label -->
+
+                <Label Text="Result status"
+          
+         FontSize="24"
+         WidthRequest="400"
+                 Padding="2"
+         FontAttributes="Bold"
+         BackgroundColor="#F47F21"
+         HorizontalTextAlignment="Center"
+         VerticalTextAlignment="Center"
+         HorizontalOptions="CenterAndExpand"
+         TextColor="White"/>
+
+                <!-- Message Label -->
+                <Label Text="result value"
+            x:Name="RepairBleedingResultMessage"
+         FontSize="16"
+         HorizontalOptions="Center"
+         TextColor="Black"
+                 FontFamily="Bold"
+         HorizontalTextAlignment="Center"/>
+
+                <!-- Close Button -->
+                <Button Text="Close"
+          FontAttributes="Bold"
+          BackgroundColor="Gray"
+          TextColor="White"
+          CornerRadius="10"
+          WidthRequest="100"
+          Clicked="OnClose"
+          HorizontalOptions="End"/>
+            </VerticalStackLayout>
+        </Frame>
+
+    </Grid>
+
+</mauiPopup:BasePopupPage>

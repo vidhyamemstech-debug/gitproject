@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             x:Class="MAUI.Views.ViewGenRtn">
+    <VerticalStackLayout BackgroundColor="#DCDDDF">
+        <StackLayout Grid.Column="0" Grid.Row="0" BackgroundColor="White" Margin="5,10,5,0">
+            <CollectionView 
+               x:Name="DynMenu"
+                HorizontalOptions="StartAndExpand"
+                VerticalOptions="Start"
+                Margin="10"
+                 SelectionChanged="MenuOnSelectionChanged"
+                SelectionMode="Single">
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout Orientation="Horizontal" ItemSpacing="20"/>
+                </CollectionView.ItemsLayout>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Border Stroke="gray"
+                         StrokeThickness="1"
+                         StrokeShape="Rectangle 10,10,10,10"
+                         BackgroundColor="#000096"
+                         Padding="16,8"
+                         HorizontalOptions="FillAndExpand">
+                            <Label Text="{Binding Name}"   HorizontalOptions="CenterAndExpand" HorizontalTextAlignment="Center"  TextColor="White" FontSize="18" FontAttributes="Bold" />
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </StackLayout>
+    
+        <Grid x:Name="ContentSPnl">
+        </Grid>
+       
+    </VerticalStackLayout>
+</ContentView>

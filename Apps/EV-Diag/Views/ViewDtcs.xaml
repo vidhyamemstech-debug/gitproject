@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MAUI.Views.ViewDtcs">
+    <Grid x:Name="gridContent" BackgroundColor="#E0E0E0">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="10*"/>
+            <RowDefinition Height="1.4*"/>
+        </Grid.RowDefinitions>
+
+        <!-- ScrollView with Content -->
+        <ScrollView Grid.Row="0" Grid.Column="0" VerticalOptions="FillAndExpand" HorizontalOptions="FillAndExpand">
+            <StackLayout Orientation="Vertical">
+                <Border Style="{StaticResource CustomBorderBlue}" Margin="5" HorizontalOptions="FillAndExpand">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition></RowDefinition>
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="2*"></ColumnDefinition>
+                            <ColumnDefinition Width="2*"></ColumnDefinition>
+                            <ColumnDefinition Width="8*"></ColumnDefinition>
+                            <ColumnDefinition Width="2.2*"></ColumnDefinition>
+                        </Grid.ColumnDefinitions>
+                        <Label Text="SNo" Grid.Row="0" Grid.Column="0" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" FontFamily="ArialFont" />
+                        <Label Text="Code" Grid.Row="0" Grid.Column="1" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" FontFamily="ArialFont" />
+                        <Label Text="Description" Grid.Row="0" Grid.Column="2" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" FontFamily="ArialFont"/>
+                        <Label Text="Status" Grid.Row="0" Grid.Column="3" HorizontalOptions="CenterAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" FontFamily="ArialFont"/>
+                    </Grid>
+                </Border>
+                <CollectionView x:Name="collectionViewDtc1">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <StackLayout Padding="5">
+                                <Border BackgroundColor="White"
+                                        Stroke="Transparent"
+                                        Margin="0"
+                                        StrokeThickness="1"
+                                        StrokeShape="Rectangle 5,5,5,5"
+                                        Padding="16,8"
+                                        HorizontalOptions="FillAndExpand">
+                                    <Border.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnBorderTapped"/>
+                                    </Border.GestureRecognizers>
+                                    <Grid>
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition></RowDefinition>
+                                        </Grid.RowDefinitions>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="2*"></ColumnDefinition>
+                                            <ColumnDefinition Width="2*"></ColumnDefinition>
+                                            <ColumnDefinition Width="8*"></ColumnDefinition>
+                                            <ColumnDefinition Width="2.2*"></ColumnDefinition>
+                                        </Grid.ColumnDefinitions>
+                                        <Label Text="{Binding Id}" Grid.Row="0" Grid.Column="0" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="14" FontAttributes="Bold" FontFamily="ArialFont"/>
+                                        <Label Text="{Binding Code}" Grid.Row="0" Grid.Column="1" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="14" FontAttributes="Bold" FontFamily="ArialFont"/>
+                                        <Label Text="{Binding Text}" Grid.Row="0" Grid.Column="2" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="14" FontAttributes="Bold" FontFamily="ArialFont"/>
+                                        <Label Text="{Binding Status}" Grid.Row="0" Grid.Column="3" HorizontalOptions="CenterAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="14" FontAttributes="Bold" FontFamily="ArialFont" />
+                                    </Grid>
+                                </Border>
+                            </StackLayout>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+            </StackLayout>
+        </ScrollView>
+
+        <Grid Grid.Row="1" Grid.Column="0" BackgroundColor="#E0E0E0" Padding="5" WidthRequest="120" HeightRequest="50"
+      HorizontalOptions="Start" VerticalOptions="End" Margin="5,0,0,10">
+
+            <!-- Status Bar Frame -->
+            <Frame BackgroundColor="#F47F21"
+           CornerRadius="5"
+           Padding="10,5"
+           HasShadow="False"
+           HorizontalOptions="Start"
+           VerticalOptions="Center">
+                <Label x:Name="statusBar"
+               Text=""
+               FontSize="20"
+               FontAttributes="Bold"
+               TextColor="Black"
+               VerticalOptions="Center"
+               HorizontalOptions="Start"
+               FontFamily="ArialFont"/>
+            </Frame>
+        </Grid>
+
+        <!-- Grid for Buttons -->
+        <Grid Grid.Row="1" Grid.Column="0" BackgroundColor="#E0E0E0" Padding="5"
+      HorizontalOptions="Center" VerticalOptions="End" Margin="0,0,0,10">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Text="Erase" BackgroundColor="#939598" TextColor="Black"
+            CornerRadius="0" FontSize="16" HeightRequest="50" WidthRequest="120"
+            FontAttributes="Bold" FontFamily="Bollinger" Clicked="Button_Erase"
+            Grid.Column="0"/>
+
+            <Button Text="Reload" BackgroundColor="#939598" TextColor="Black"
+            CornerRadius="0" FontSize="16" HeightRequest="50" WidthRequest="120"
+            FontAttributes="Bold" FontFamily="Bollinger" Clicked="Button_Reload"
+            Grid.Column="2"/>
+        </Grid>
+
+
+    </Grid>
+</ContentView>

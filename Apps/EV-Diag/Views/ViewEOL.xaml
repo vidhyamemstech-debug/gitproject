@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MAUI.Views.ViewEOL">
+    <Grid BackgroundColor="#E5E5E5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1.0*"></RowDefinition>
+            <RowDefinition Height="3.8*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <StackLayout Grid.Column="0" Grid.Row="0" VerticalOptions="CenterAndExpand" BackgroundColor="#E5E5E5" Margin="5">
+            <CollectionView
+            x:Name="DynMenu"
+            HorizontalOptions="StartAndExpand"
+            VerticalOptions="Start"
+            Margin="10"
+            SelectionMode="Single">
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout Orientation="Horizontal" ItemSpacing="20"/>
+                </CollectionView.ItemsLayout>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Border Stroke="gray"
+                 StrokeThickness="1"
+                 StrokeShape="Rectangle 10,10,10,10"
+                 BackgroundColor="{Binding BackgroundColor}"
+                 Padding="16,8"
+                 HorizontalOptions="FillAndExpand">
+                            <Label Text="{Binding Name}" WidthRequest="130"  HorizontalOptions="CenterAndExpand" HorizontalTextAlignment="Center"  TextColor="White" FontSize="18" FontAttributes="Bold" />
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </StackLayout>
+        <Grid x:Name="ContentSPnl" Grid.Row="1" Grid.Column="0" Margin="2" BackgroundColor="#E5E5E5">
+        </Grid>
+        <StackLayout Orientation="Horizontal" Grid.Row="2" Grid.Column="1" HeightRequest="50"  Margin="1" >
+            <!--<Label x:Name="lblStatus" TextColor="red"/>-->
+            <HorizontalStackLayout HorizontalOptions="EndAndExpand" VerticalOptions="CenterAndExpand" >
+                <Label x:Name="lblStatus" HorizontalOptions="CenterAndExpand" VerticalOptions="CenterAndExpand" Padding="6" FontSize="Micro"  TextColor="red"/>
+                <Button
+     x:Name="btnStart"
+     Text="Start"
+     TextColor="Black"
+     CornerRadius="0"
+     FontAttributes="Bold"
+     FontFamily="Bollinger"
+     BackgroundColor="#F47F21"
+     HorizontalOptions="FillAndExpand"
+     Margin="5,0"
+     Padding="6"
+     WidthRequest="160"
+     FontSize="16"
+     Clicked="btnStart_Clicked"
+    />
+                <Button
+            x:Name="btnStop"
+            Text="Stop"
+            TextColor="Black"
+            CornerRadius="0"
+            FontAttributes="Bold"
+            FontFamily="Bollinger"
+            BackgroundColor="#F47F21"
+            Padding="6"
+            WidthRequest="160"
+            FontSize="16"
+            HorizontalOptions="FillAndExpand"
+             Margin="5,0"
+            Clicked="btnStop_Clicked"
+              />
+
+                <Button
+    x:Name="btnNext"
+    Text="Next"
+    TextColor="Black"
+    CornerRadius="0"
+    FontAttributes="Bold"
+    FontFamily="Bollinger"
+    BackgroundColor="Gray"
+    Padding="6"
+    WidthRequest="160"
+    FontSize="16"
+    Clicked="btnNext_Clicked"
+    HorizontalOptions="FillAndExpand"
+    Margin="5,0"
+    />
+            </HorizontalStackLayout>
+        </StackLayout>
+    </Grid>
+</ContentView>

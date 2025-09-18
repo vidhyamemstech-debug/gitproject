@@ -1,0 +1,14 @@
+Publisher.exe
+.filter
+index.json
+.key
+-MaterialDesignThemes.Wpf.dll
+-MaterialDesignColors.dll
+-MahApps.Metro.IconPacks.Material.dll
+-ControlzEx.dll
+-AutoUpdate.exe
+-IvaDiag.WinFrms.exe
+-AppData_xlsm.zip
+-System.Windows.Interactivity.dll
+-AppData/ECUList/DCM7.1_AL/*
+-AppData/ECUList/DCM7_1_AL_H4/*

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<mauiPopup:BasePopupPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:mauiPopup="clr-namespace:MauiPopup.Views;assembly=MauiPopup"
+             x:Class="EV_Diag.CustomControls.PrePopup"
+             Background="Transparent"
+             IsCloseOnBackgroundClick="False"
+              >
+    <VerticalStackLayout>
+        <!-- Outer grid for centering -->
+        <Grid HorizontalOptions="FillAndExpand" VerticalOptions="FillAndExpand">
+            <!-- Popup frame -->
+            <Frame BackgroundColor="White"
+           Padding="30"
+           BorderColor="Black"
+           HorizontalOptions="Center"
+           VerticalOptions="Center"
+          >
+                <VerticalStackLayout Spacing="25">
+                    <!-- Popup Title Label -->
+                    <Label Text="Note"
+               FontSize="20"
+               WidthRequest="400"
+               Padding="2"
+               FontAttributes="Bold"
+               BackgroundColor="#F47F21"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center"
+               HorizontalOptions="CenterAndExpand"
+               TextColor="Black"/>
+                    <!-- Message Label -->
+                    <Label
+               x:Name="contentLabel"
+               Text="Do you want to select an item from the collection?"
+               FontSize="16"
+               MaximumWidthRequest="800"         
+               HorizontalOptions="Start"
+               TextColor="Black"
+               FontFamily="Bold"
+               HorizontalTextAlignment="Start"/>
+                    <!-- Close Button -->
+                    <Button Text="Ok"
+                FontAttributes="Bold"
+                BackgroundColor="Gray"
+                TextColor="Black"
+                CornerRadius="10"
+                WidthRequest="100"
+                x:Name="btnPre"
+                Clicked="btnPre_Clicked"
+                HorizontalOptions="End"/>
+                </VerticalStackLayout>
+            </Frame>
+        </Grid>
+    </VerticalStackLayout>
+</mauiPopup:BasePopupPage>

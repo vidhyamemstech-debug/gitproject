@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MAUI.CustomControls.EolParameter">
+    <Grid BackgroundColor="#E5E5E5">
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition />
+        </Grid.ColumnDefinitions>
+        <Grid Grid.Column="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition />
+            </Grid.ColumnDefinitions>
+            <Grid Grid.Column="0" Grid.Row="0" >
+                <ScrollView Grid.Column="0" Grid.Row="0"   VerticalOptions="FillAndExpand" HorizontalOptions="FillAndExpand">
+                    <StackLayout Orientation="Vertical" Margin="0,10,0,0" >
+                        <Border Style="{StaticResource CustomBorderRed}" Margin="1" HorizontalOptions="FillAndExpand">
+                            <Grid >
+                                <Grid.RowDefinitions>
+                                    <RowDefinition></RowDefinition>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="8*"></ColumnDefinition>
+                                    <ColumnDefinition Width="6*"></ColumnDefinition>
+                                    <ColumnDefinition Width="6*"></ColumnDefinition>
+                                    <ColumnDefinition Width="5*"></ColumnDefinition>
+                                </Grid.ColumnDefinitions>
+                                <Label Text="Name"  Grid.Row="0" Grid.Column="0" HorizontalOptions="StartAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" />
+                                <Label Text="Actuation Time (Sec)" Grid.Row="0" Grid.Column="1" HorizontalOptions="CenterAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" />
+                                <Label Text="Delay Time (Sec)" Grid.Row="0" Grid.Column="2" HorizontalOptions="CenterAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" />
+                                <Label Text="Result" Grid.Row="0" Grid.Column="3" HorizontalOptions="StartAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" />
+                            </Grid>
+                        </Border>
+                        <CollectionView x:Name="collectionViewSplParam" Margin="0,1,0,0" ItemsSource="{Binding list}" SelectionMode="Single" SelectionChanged="collectionViewSplParam_SelectionChanged">
+                            <CollectionView.ItemTemplate>
+                                <DataTemplate>
+                                    <StackLayout Padding="5">
+                                        <Border
+                                             BackgroundColor="{Binding IsSelected, Converter={StaticResource BoolToColorConverter}}"
+                                           Stroke="gray"
+                                             Margin="0"
+                                             StrokeThickness="1"
+                                             StrokeShape="Rectangle 5,5,5,5"
+                                             Padding="16,8"
+                                             HorizontalOptions="FillAndExpand">
+                                            <!--<Border.GestureRecognizers>
+                                                <TapGestureRecognizer Tapped="OnBorderTapped"/>
+                                            </Border.GestureRecognizers>-->
+                                            <Grid>
+                                                <Grid.RowDefinitions>
+                                                    <RowDefinition Height="Auto"></RowDefinition>
+                                                </Grid.RowDefinitions>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="8*"></ColumnDefinition>
+                                                    <ColumnDefinition Width="6*"></ColumnDefinition>
+                                                    <ColumnDefinition Width="6*"></ColumnDefinition>
+                                                    <ColumnDefinition Width="5*"></ColumnDefinition>
+                                                </Grid.ColumnDefinitions>
+                                                <Label Text="{Binding Name}"
+                                                Grid.Row="0"
+                                                Grid.Column="0"
+                                                HorizontalOptions="StartAndExpand"
+                                                VerticalOptions="CenterAndExpand"
+                                                TextColor="Black"
+                                                FontSize="14"
+                                                FontAttributes="Bold" />
+                                                <StackLayout Orientation="Horizontal" Grid.Row="0" Grid.Column="1" HorizontalOptions="CenterAndExpand">
+                                                    <HorizontalStackLayout Margin="0,0,0,0">
+                                                        <Button  x:Name="decrementActuationBtn" HeightRequest="10" Clicked="OnDecrementTimeClicked" BackgroundColor="#F47F21" Text="-"/>
+                                                        <Entry x:Name="ActuationEntry"
+                                                           BackgroundColor="WhiteSmoke"
+                                                           HeightRequest="10"
+                                                           Margin="5,0,5,0"
+                                                           Text="{Binding ActuationTime}"
+                                                           FontSize="18"
+                                                           WidthRequest="5"
+                                                           Keyboard="Text"/>
+                                                        <!--<Label x:Name="actText" Text="{Binding ActuationSec}" VerticalTextAlignment="Center" Margin="5,0,5,0"/>-->
+                                                        <Button  x:Name="incrementActuationBtn" HeightRequest="10" Clicked="OnIncrementTimeClicked" BackgroundColor="#F47F21" Text="+"/>
+                                                    </HorizontalStackLayout>
+                                                </StackLayout>
+                                                <StackLayout Orientation="Horizontal" Grid.Row="0" Grid.Column="2" HorizontalOptions="CenterAndExpand">
+                                                    <HorizontalStackLayout Margin="0,0,0,0">
+                                                        <Button  x:Name="decrementDelayActuationBtn" HeightRequest="10" Clicked="OnDelayDecrementTimeClicked" BackgroundColor="#F47F21" Text="-"/>
+                                                        <Entry x:Name="DelayEntry"
+                                                          BackgroundColor="WhiteSmoke"
+                                                          HeightRequest="10"
+                                                          Margin="5,0,5,0"
+                                                          Text="{Binding DelayTime}"
+                                                          FontSize="18"
+                                                          WidthRequest="5"
+                                                          Keyboard="Text"/>
+                                                        <!--<Label x:Name="delayText" Text="{Binding DelaySec}" TextColor="Red"   VerticalTextAlignment="Center" Margin="5,0,5,0"/>-->
+                                                        <Button  x:Name="incrementDelayActuationBtn" HeightRequest="10" Clicked="OnDelayIncrementTimeClicked" BackgroundColor="#F47F21" Text="+"/>
+                                                    </HorizontalStackLayout>
+                                                </StackLayout>
+
+                                                <Label Text="{Binding Result}"
+                                                Grid.Row="0"
+                                                Grid.Column="3"
+                                                HorizontalOptions="StartAndExpand"
+                                                VerticalOptions="CenterAndExpand"
+                                                TextColor="Black"
+                                                FontSize="14"
+                                                FontAttributes="Bold" />
+                                            </Grid>
+                                        </Border>
+                                    </StackLayout>
+                                </DataTemplate>
+                            </CollectionView.ItemTemplate>
+                        </CollectionView>
+                    </StackLayout>
+                </ScrollView>
+            </Grid>
+        </Grid>
+    </Grid>
+</ContentView>

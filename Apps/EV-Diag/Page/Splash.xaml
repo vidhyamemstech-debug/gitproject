@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MAUI.Page.Splash"
+             Shell.NavBarIsVisible="False"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#DCDDDF"
+             Title="Splash">
+    <ContentPage.Content>
+        <Grid Padding="20">
+            <!-- Main Layout -->
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <!-- Header Section -->
+            <Grid Grid.Row="0" Margin="10,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Left Logo and Text -->
+                <StackLayout Orientation="Vertical" VerticalOptions="Center" HorizontalOptions="Center" Grid.Column="0">
+                    <Image Source="left_logo.png" HeightRequest="30" />
+                    
+                </StackLayout>
+
+                <!-- Right Logo -->
+                <Image Source="right_logo.png"
+                       HeightRequest="62"
+                       VerticalOptions="Start"
+                       HorizontalOptions="End"
+                       Grid.Column="2"
+                       Margin="0,-10,0,0" />
+            </Grid>
+
+            <!-- Main Content Section -->
+            <Grid Grid.Row="1" Margin="0,20">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*" />
+                    <ColumnDefinition Width="3*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Truck Image -->
+                <Image Source="bo.png"
+                       Aspect="AspectFit"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Center"
+                       Grid.Column="0" />
+
+                <!-- Right Panel -->
+                <StackLayout Grid.Column="1" VerticalOptions="Start" HorizontalOptions="Start" Padding="40,120,40,120" Spacing="20">
+                    <Label Text="BOLLINGER MOTORS DIAGNOSTIC MULTI TOOL"
+                           FontSize="32"
+                           FontAttributes="Bold"
+                           FontFamily="Bollinger"
+                           TextColor="Black"
+                           HorizontalOptions="Start"
+                           Margin="0,0,0,0" />
+
+                    <!-- Language Picker UI -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <!-- Label for Language Selection -->
+                        <Label Text="Language:"
+           FontSize="24"
+           FontFamily="ArialFont"
+           TextColor="Black"
+           HorizontalOptions="End"
+           VerticalOptions="Center"
+           Margin="0,0,10,0"
+           Grid.Column="0"/>
+
+                        <!-- Frame to Display Selected Language (Flag + Text) -->
+                        <Frame Grid.Column="1"
+           HasShadow="False"
+           Padding="5"
+           BorderColor="Gray"
+           CornerRadius="5"
+           BackgroundColor="White"
+           HorizontalOptions="Start">
+                            <StackLayout Orientation="Horizontal" Spacing="10">
+                                <Image Source="{Binding SelectedLanguage.Flag}" HeightRequest="24" WidthRequest="24"/>
+                                <Label Text="{Binding SelectedLanguage.Name}" FontSize="20" VerticalOptions="Center"/>
+                            </StackLayout>
+                        </Frame>
+                    </Grid>
+
+                    <!-- Picker for Language Selection (Always Visible) -->
+                    <Picker x:Name="LanguagePicker"
+        ItemsSource="{Binding Languages}"
+        SelectedItem="{Binding SelectedLanguage, Mode=TwoWay}"
+        ItemDisplayBinding="{Binding Name}"
+        Title="Select Language"
+        FontSize="20"
+        FontFamily="ArialFont"
+        HorizontalOptions="Start"
+        VerticalOptions="Center"
+        WidthRequest="220"
+                            IsVisible="False"/>
+
+
+                    <!-- Imperial Text -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Label Text="Unit :"
+                               FontSize="24"
+                               TextColor="Black"
+                               FontFamily="ArialFont"
+                               HorizontalOptions="End"
+                               VerticalOptions="Center"
+                               Margin="0,0,10,0"
+                               Grid.Column="0"/>
+                        <Picker x:Name="UnitPicker"
+                                FontSize="20"
+                                HorizontalOptions="Start"
+                                VerticalOptions="Center"
+                                FontFamily="ArialFont"
+                                WidthRequest="220"
+                                Grid.Column="1"
+                                IsVisible="False"/>
+                        <Label Text="Imperial"
+                               FontSize="22"
+                               TextColor="Black"
+                               VerticalOptions="Center"
+                               HorizontalOptions="Start"
+                               Padding="5,0,0,0"
+                               FontFamily="ArialFont"
+                               WidthRequest="220"
+                               Grid.Column="1"/>
+                        
+                    </Grid>
+
+                    <!-- Release Version Label Added Here -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="Release :"
+           FontSize="24"
+           TextColor="Black"
+           FontFamily="ArialFont"
+           HorizontalOptions="End"
+           VerticalOptions="Center"
+           Margin="0,0,10,0"
+           Grid.Column="0" />
+
+                        <Label Text="5.2.0"
+           FontSize="22"
+           TextColor="Black"
+           FontFamily="ArialFont"
+           HorizontalOptions="Start"
+           VerticalOptions="Center"
+           Grid.Column="1" />
+                    </Grid>
+
+
+                    <!-- Start Button -->
+                    <Button Text="START"
+                            Margin="0,10,0,0"
+                            BackgroundColor="#939598"
+                            TextColor="Black"
+                            FontAttributes="Bold"
+                            FontSize="20"
+                            FontFamily="Bollinger"
+                            WidthRequest="120"
+                            HeightRequest="40"
+                            CornerRadius="0"
+                            Clicked="OnStartButtonClicked"
+                            HorizontalOptions="Start">
+                        <Button.Triggers>
+                            <Trigger TargetType="Button" Property="IsPressed" Value="True">
+                                <Setter Property="BackgroundColor" Value="#F47F21" />
+                                <Setter Property="TextColor" Value="Black" />
+                            </Trigger>
+                            <Trigger TargetType="Button" Property="IsPressed" Value="False">
+                                <Setter Property="BackgroundColor" Value="#939598" />
+                                <Setter Property="TextColor" Value="Black" />
+                            </Trigger>
+                        </Button.Triggers>
+                    </Button>
+                </StackLayout>
+            </Grid>
+        </Grid>
+    </ContentPage.Content>
+</ContentPage>

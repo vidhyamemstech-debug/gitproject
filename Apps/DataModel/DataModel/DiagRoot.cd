@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="NameAndType">
+  <Class Name="Iva.Diagroot.cHistory">
+    <Position X="2.75" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAgAAAAAAAAAAAAAABAAAAAAAAIAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cOEM">
+    <Position X="5" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cECU">
+    <Position X="0.5" Y="2.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAEAEAAAAAgAAAAAABAAAJAACAAgAAAACAAAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cByteConfig">
+    <Position X="0.5" Y="5.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAQAAAAAAAAAAAAQAAAgAAAAAAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cFrame">
+    <Position X="7.25" Y="5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAAAAAAAAAAAAAAABAAAAAAAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cRoutine">
+    <Position X="0.5" Y="7.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cDTC">
+    <Position X="0.5" Y="9.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAIAAAAAAAAAAAAgAAAAAAAAAAAAAAAACAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cIdent">
+    <Position X="2.75" Y="9" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAgAAEAAAAAAAAAAAAIAAAAAAAAIAAAAAAABAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cSplFunc">
+    <Position X="5" Y="9.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAAAAAAAACAAAAAAQIAAABAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cDTCErase">
+    <Position X="5" Y="7.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAgAAAAAAAAAAAAAIAAAAQAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cEnum">
+    <Position X="5" Y="4.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAACAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cStringTable">
+    <Position X="5" Y="6" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cActuator">
+    <Position X="5" Y="2.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAIAAAAAAAAAAAAAAAAIAAAAAAAAAAACCAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cDynVal">
+    <Position X="7.25" Y="6.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAACAAAAAAAAJAAACAAAAAAARAAAIAACAAQAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cService">
+    <Position X="7.25" Y="3" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAIAAAAAAABAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cECUVariant">
+    <Position X="2.75" Y="2.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAUABAAAAIAAAAAAgIAAAAAABAAAAAAIgAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cGroupItem">
+    <Position X="7.25" Y="9.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAACAAAAAgA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cCommParam">
+    <Position X="2.75" Y="11.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAAAEAAAAAAAAAAAAMAAAAQAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cDiagroot">
+    <Position X="0.5" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAACAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cVehicle">
+    <Position X="7.25" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>iAAAAAAAAAAAAIAAAAAAAAAAAAAAACAAAQAAAAgAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.DiagElement">
+    <Position X="0.5" Y="11.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAAAAAAACAAgAAEBAAAAAAAAAAAAAAAAIASAAAAAAA=</HashCode>
+      <FileName>DataModel\DiagElement.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Iva.Diagroot.cDTCConfig">
+    <Position X="2.75" Y="5.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAIAAAAAAABAIAAAAIAAAAAAAEAAAjAARAAAAAE=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Iva.Diagroot.cEnvMap">
+    <Position X="9.5" Y="6.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="Iva.Diagroot.eEndian">
+    <Position X="5" Y="13" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Iva.Diagroot.eCommParamType">
+    <Position X="5" Y="11.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAQAAAAAAAAAAAACAAAAAAAAAAAAAAAEAA=</HashCode>
+      <FileName>DataModel\Diagroot.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

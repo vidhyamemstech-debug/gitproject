@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<toolkit:Popup xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             x:Class="MAUI.CustomControls.LoadingBar">
+    <VerticalStackLayout>
+        <Label Text="Please Wait for an ECU"/>
+        <HorizontalStackLayout>
+            <ProgressBar ProgressColor="LightBlue" HeightRequest="30" WidthRequest="150" ScaleX="4" ScaleY="1" Progress="0.5"></ProgressBar>
+            <ImageButton Source="ic.png" WidthRequest="20" HeightRequest="20" Clicked="ImageButton_Clicked"></ImageButton>
+        </HorizontalStackLayout>
+        
+    </VerticalStackLayout>
+</toolkit:Popup>

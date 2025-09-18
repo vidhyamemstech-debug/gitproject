@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MAUI.CustomControls.PreCondition">
+    <ScrollView VerticalOptions="FillAndExpand" HorizontalOptions="FillAndExpand">
+        <VerticalStackLayout>
+
+            <StackLayout Orientation="Vertical" x:Name="preList" Margin="0,10,0,0">
+
+                <Border Style="{StaticResource CustomBorderRed}" Margin="5" HorizontalOptions="FillAndExpand">
+                    <Grid >
+                        <Grid.RowDefinitions>
+                            <RowDefinition></RowDefinition>
+
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="10*"></ColumnDefinition>
+                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="Name"  Grid.Row="0" Grid.Column="0" HorizontalOptions="StartAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" />
+                        <Label Text="Value" Grid.Row="0" Grid.Column="1" HorizontalOptions="StartAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" />
+                        <Label Text="Unit" Grid.Row="0" Grid.Column="2" HorizontalOptions="StartAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" />
+                        <Label Text="Min" Grid.Row="0" Grid.Column="3" HorizontalOptions="StartAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" />
+                        <Label Text="Max" Grid.Row="0" Grid.Column="4" HorizontalOptions="StartAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" />
+                        <Label Text="Result" Grid.Row="0" Grid.Column="5" HorizontalOptions="StartAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" />
+                    </Grid>
+                </Border>
+                <CollectionView x:Name="collectionViewSplDyn" Margin="0,5,0,0" ItemsSource="{Binding ColItems}">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <StackLayout Padding="5">
+                                <Border BackgroundColor="White"
+                  Stroke="Transparent" 
+                    Margin="0"
+                    StrokeThickness="1"
+                    StrokeShape="Rectangle 5,5,5,5"
+                    Padding="16,8"
+                    HorizontalOptions="FillAndExpand">
+                                    <!--<Border.GestureRecognizers>
+                             <TapGestureRecognizer Tapped="OnBorderTapped"/>
+                         </Border.GestureRecognizers>-->
+
+                                    <Grid>
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="Auto"></RowDefinition>
+                                        </Grid.RowDefinitions>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="10*"></ColumnDefinition>
+                                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                                        </Grid.ColumnDefinitions>
+                                        <Label Text="{Binding Name}"
+                               Grid.Row="0"
+                               Grid.Column="0"
+                               HorizontalOptions="StartAndExpand"
+                               TextColor="Black"
+                               FontSize="14"
+                               FontAttributes="Bold" />
+                                        <Label Text="{Binding Value}"
+                               Grid.Row="0"
+                               Grid.Column="1"
+                               HorizontalOptions="StartAndExpand"
+                               TextColor="Black"
+                               FontSize="14"
+                               FontAttributes="Bold" />
+                                        <Label Text="{Binding Unit}"
+                               Grid.Row="0"
+                               Grid.Column="2"
+                               HorizontalOptions="StartAndExpand"
+                               TextColor="Black"
+                               FontSize="14"
+                               FontAttributes="Bold" />
+
+                                        <Label Text="{Binding Min}"
+                               Grid.Row="0"
+                               Grid.Column="3"
+                               HorizontalOptions="StartAndExpand"
+                               TextColor="Black"
+                               FontSize="14"
+                               FontAttributes="Bold" />
+
+                                        <Label Text="{Binding Max}"
+                               Grid.Row="0"
+                               Grid.Column="4"
+                               HorizontalOptions="StartAndExpand"
+                               TextColor="Black"
+                               FontSize="14"
+                               FontAttributes="Bold" />
+                                        <Label Text="{Binding Result}"
+                                Grid.Row="0"
+                                Grid.Column="5"
+                                HorizontalOptions="StartAndExpand"
+                                TextColor="Black"
+                                FontSize="14"
+                                FontAttributes="Bold" />
+                                    </Grid>
+                                </Border>
+                            </StackLayout>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+            </StackLayout>
+
+            <StackLayout Orientation="Vertical" x:Name="oemList">
+
+                <Border Style="{StaticResource CustomBorderRed}" Margin="5" HorizontalOptions="FillAndExpand">
+                    <Grid >
+                        <Grid.RowDefinitions>
+                            <RowDefinition></RowDefinition>
+
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                            <ColumnDefinition Width="3*"></ColumnDefinition>
+
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="Name"  Grid.Row="0" Grid.Column="0" HorizontalOptions="StartAndExpand" TextColor="White" FontSize="18" FontAttributes="Bold" />
+                        <Label Text="Value" Grid.Row="0" Grid.Column="1" HorizontalOptions="StartAndExpand" TextColor="White" FontSize="18" FontAttributes="Bold" />
+
+                    </Grid>
+                </Border>
+                <CollectionView x:Name="collectionViewIdent" Margin="0,5,0,0" ItemsSource="{Binding ColItems}">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <StackLayout Padding="5">
+                                <Border BackgroundColor="White"
+                                      Stroke="Transparent" 
+                                        Margin="0"
+                                        StrokeThickness="1"
+                                        StrokeShape="Rectangle 5,5,5,5"
+                                        Padding="16,8"
+                                        HorizontalOptions="FillAndExpand">
+                                    <!--<Border.GestureRecognizers>
+                     <TapGestureRecognizer Tapped="OnBorderTapped"/>
+                 </Border.GestureRecognizers>-->
+
+                                    <Grid>
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="Auto"></RowDefinition>
+                                        </Grid.RowDefinitions>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="3*"></ColumnDefinition>
+                                            <ColumnDefinition Width="3*"></ColumnDefinition>
+
+                                        </Grid.ColumnDefinitions>
+                                        <Label Text="{Binding Name}"
+                       Grid.Row="0"
+                       Grid.Column="0"
+                       HorizontalOptions="StartAndExpand"
+                       TextColor="Black"
+                       FontSize="14"
+                       FontAttributes="Bold" />
+                                        <Label Text="{Binding Value}"
+                       Grid.Row="0"
+                       Grid.Column="1"
+                       HorizontalOptions="StartAndExpand"
+                       TextColor="Black"
+                       FontSize="14"
+                       FontAttributes="Bold" />
+
+                                    </Grid>
+                                </Border>
+                            </StackLayout>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+            </StackLayout>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+</ContentView>

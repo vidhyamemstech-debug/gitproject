@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:CustomControls="clr-namespace:MAUI.CustomControls"
+             x:Class="MAUI.Views.ViewActuators">
+    <Grid BackgroundColor="#E5E5E5">
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <!--<ColumnDefinition />-->
+            <ColumnDefinition />
+        </Grid.ColumnDefinitions>
+
+        <Grid Grid.Column="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="0.14*"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition />
+            </Grid.ColumnDefinitions>
+            <Grid Grid.Column="0" Grid.Row="0" >
+                <ScrollView Grid.Column="0" Grid.Row="0"   VerticalOptions="FillAndExpand" HorizontalOptions="FillAndExpand">
+                    <StackLayout Orientation="Vertical" Margin="0,20,0,0">
+                        <Border Style="{StaticResource CustomBorderRed}" Margin="5" HorizontalOptions="FillAndExpand">
+                            <Grid >
+                                <Grid.RowDefinitions>
+                                    <RowDefinition></RowDefinition>
+
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="6*"></ColumnDefinition>
+                                    <ColumnDefinition Width="2*"></ColumnDefinition>
+                                    <ColumnDefinition Width="2*"></ColumnDefinition>
+                                </Grid.ColumnDefinitions>
+
+                                <Label Text="Name"  Grid.Row="0" Grid.Column="0" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" FontFamily="ArialFont" />
+                                <Label Text="Status" Grid.Row="0" Grid.Column="1" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" FontFamily="ArialFont"/>
+                                <Label Text="Result" Grid.Row="0" Grid.Column="2" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="18" FontAttributes="Bold" FontFamily="ArialFont"/>
+                            </Grid>
+                        </Border>
+                        <CollectionView x:Name="collectionViewAct" SelectionMode="Single" SelectionChanged="CollectionViewAct_SelectionChanged">
+                            <CollectionView.ItemTemplate>
+                                <DataTemplate>
+
+                                    <StackLayout Padding="5">
+                                        <Border Stroke="Transparent"
+                                                BackgroundColor="White"
+                                                StrokeThickness="2"
+                                                StrokeShape="Rectangle 5,5,5,5"
+                                                Padding="16,8"
+                                                HorizontalOptions="FillAndExpand">
+                                            <Border.GestureRecognizers>
+                                                <TapGestureRecognizer Tapped="OnBorderTapped"/>
+                                            </Border.GestureRecognizers>
+                                            <Grid>
+                                                <Grid.RowDefinitions>
+                                                    <RowDefinition></RowDefinition>
+
+                                                </Grid.RowDefinitions>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="6*"></ColumnDefinition>
+                                                    <ColumnDefinition Width="2*"></ColumnDefinition>
+                                                    <ColumnDefinition Width="2*"></ColumnDefinition>
+                                                </Grid.ColumnDefinitions>
+
+                                                <Label Text="{Binding Name}"  Grid.Row="0" Grid.Column="0" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="14" FontAttributes="Bold" FontFamily="ArialFont"/>
+                                                <Label Text="{Binding Result}" Grid.Row="0" Grid.Column="1" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="14" FontAttributes="Bold" FontFamily="ArialFont" />
+                                                <Label Text="{Binding Status}" Grid.Row="0" Grid.Column="2" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand" TextColor="Black" FontSize="14" FontAttributes="Bold" FontFamily="ArialFont"/>
+
+                                            </Grid>
+                                        </Border>
+                                    </StackLayout>
+                                </DataTemplate>
+                            </CollectionView.ItemTemplate>
+                        </CollectionView>
+                    </StackLayout>
+                </ScrollView>
+            </Grid>
+            <Grid Grid.Column="0" Grid.Row="1"  BackgroundColor="#E5E5E5" >
+                <StackLayout Orientation="Horizontal" Grid.Row="0" Grid.Column="1" Margin="10,0" HeightRequest="50" >
+                    <HorizontalStackLayout HorizontalOptions="EndAndExpand" VerticalOptions="CenterAndExpand"  >
+                        <Button
+      x:Name="btnStart"
+      Text="Start"
+      TextColor="Black"
+      CornerRadius="0"
+      FontAttributes="Bold"
+      BackgroundColor="#F47F21"
+      HorizontalOptions="FillAndExpand"
+      Margin="5,0"
+      Padding="6"
+      WidthRequest="160"
+      FontSize="16"
+      FontFamily="Bollinger"
+      Clicked="BtnStart_Click"/>
+                        <Button
+                             x:Name="btnStop"
+                             Text="Stop"
+                             TextColor="Black"
+                             CornerRadius="0"
+                             FontAttributes="Bold"
+                             BackgroundColor="#F47F21"
+                             Padding="6"
+                             WidthRequest="160"
+                             FontSize="16"
+                             FontFamily="Bollinger"
+                             HorizontalOptions="FillAndExpand"
+                             Margin="5,0"
+                             Clicked="BtnStop_Click"/>
+                        <CustomControls:UCActControl x:Name="ucActCtrl" Grid.Column="1" />
+                        
+                    </HorizontalStackLayout>
+                </StackLayout>
+            </Grid>
+        </Grid>
+
+    </Grid>
+</ContentView>

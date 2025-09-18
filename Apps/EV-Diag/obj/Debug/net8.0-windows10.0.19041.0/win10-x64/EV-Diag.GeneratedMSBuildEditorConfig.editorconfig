@@ -1,0 +1,238 @@
+is_global = true
+build_property.MvvmToolkitEnableINotifyPropertyChangingSupport = true
+build_property._MvvmToolkitIsUsingWindowsRuntimePack = true
+build_property.CsWinRTComponent = 
+build_property.CsWinRTAotOptimizerEnabled = true
+build_property.CsWinRTAotOptimizerEnabled = true
+build_property.CsWinRTAotWarningLevel = 
+build_property.CsWinRTAotWarningLevel = 
+build_property.TargetFramework = net8.0-windows10.0.19041.0
+build_property.TargetPlatformMinVersion = 10.0.17763.0
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 9A19103F-16F7-4668-BE54-9A1E7A4F7556
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = EV_Diag
+build_property.ProjectDir = C:\Demo Git\team_aibond-bomo-5a2540706681\Apps\EV-Diag\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTAotExportsEnabled = 
+build_property.CsWinRTRcwFactoryFallbackGeneratorForceOptIn = 
+build_property.CsWinRTRcwFactoryFallbackGeneratorForceOptOut = 
+build_property.CsWinRTCcwLookupTableGeneratorEnabled = true
+build_property.CsWinRTMergeReferencedActivationFactories = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/CustomDropdown.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.CustomDropdown.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\CustomDropdown.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\CustomDropdown.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/DashboardButton.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.DashboardButton.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\DashboardButton.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\DashboardButton.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/EolParameter.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.EolParameter.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\EolParameter.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\EolParameter.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/LoadingBar.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.LoadingBar.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\LoadingBar.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\LoadingBar.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/LoadingPopup.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.LoadingPopup.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\LoadingPopup.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\LoadingPopup.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/MainMenuControl.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.MainMenuControl.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\MainMenuControl.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\MainMenuControl.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/Measurement.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.Measurement.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\Measurement.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\Measurement.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/MenuLoadingBar.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.MenuLoadingBar.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\MenuLoadingBar.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\MenuLoadingBar.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/Parameter.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.Parameter.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\Parameter.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\Parameter.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/PreCondition.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.PreCondition.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\PreCondition.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\PreCondition.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/PrePopup.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.PrePopup.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\PrePopup.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\PrePopup.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/RepairBleedingResultPopup.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.RepairBleedingResultPopup.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\RepairBleedingResultPopup.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\RepairBleedingResultPopup.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/RepairBleeding_Parameter.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.RepairBleeding_Parameter.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\RepairBleeding_Parameter.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\RepairBleeding_Parameter.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/SubMenuControl.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.SubMenuControl.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\SubMenuControl.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\SubMenuControl.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/UCActControl.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.UCActControl.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\UCActControl.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\UCActControl.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/CustomControls/UIResult.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.CustomControls.UIResult.xaml
+build_metadata.AdditionalFiles.TargetPath = CustomControls\UIResult.xaml
+build_metadata.AdditionalFiles.RelativePath = CustomControls\UIResult.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Page/Dashboard.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Page.Dashboard.xaml
+build_metadata.AdditionalFiles.TargetPath = Page\Dashboard.xaml
+build_metadata.AdditionalFiles.RelativePath = Page\Dashboard.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Page/Splash.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Page.Splash.xaml
+build_metadata.AdditionalFiles.TargetPath = Page\Splash.xaml
+build_metadata.AdditionalFiles.RelativePath = Page\Splash.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/PopupView.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.PopupView.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\PopupView.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\PopupView.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/ViewActuators.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.ViewActuators.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ViewActuators.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ViewActuators.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/ViewC3i.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.ViewC3i.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ViewC3i.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ViewC3i.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/ViewDtcs.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.ViewDtcs.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ViewDtcs.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ViewDtcs.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/ViewDynVal.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.ViewDynVal.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ViewDynVal.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ViewDynVal.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/ViewEOL.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.ViewEOL.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ViewEOL.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ViewEOL.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/ViewEvacFill.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.ViewEvacFill.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ViewEvacFill.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ViewEvacFill.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/ViewGenRtn.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.ViewGenRtn.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ViewGenRtn.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ViewGenRtn.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/ViewIdent.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.ViewIdent.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ViewIdent.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ViewIdent.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/ViewRepairBleed.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.ViewRepairBleed.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ViewRepairBleed.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ViewRepairBleed.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/ViewSplFn.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.ViewSplFn.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ViewSplFn.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ViewSplFn.xaml
+
+[C:/Demo Git/team_aibond-bomo-5a2540706681/Apps/EV-Diag/Views/ViewVehicleSelection.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = EV_Diag.Views.ViewVehicleSelection.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ViewVehicleSelection.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ViewVehicleSelection.xaml
